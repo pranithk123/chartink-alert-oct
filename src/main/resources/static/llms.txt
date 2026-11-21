@@ -1,34 +1,22 @@
-# NotifyU Digital Services & Subscriptions
+# NotifyU services and subscription offers
 
-> NotifyU provides verified premium software upgrades, developer tools, educational subscriptions, and digital productivity services at discounted rates for Indian users with instant UPI activation and Telegram delivery.
+> NotifyU lists subscription offers, vouchers and account access with ordering and support through Telegram. Product pages contain prices, terms, delivery methods and eligibility information.
 
-## Core Alert Tools
-- [Chartink & TradingView Alerts to Telegram](https://notifyu.me/): Instant webhook alert forwarding service connecting Chartink scanners and TradingView alerts directly to private Telegram channels and groups.
+## Alert tools
+- [Telegram alert forwarding](https://notifyu.me/): Chartink, TradingView and webhook alerts.
 
-## Product Catalog & Services Hub
-- [All Services Directory](https://notifyu.me/services.html): Complete index of verified premium tools, developer credits, and subscription passes.
+## Subscription catalog
+- [All offers](https://notifyu.me/services.html): Compare all ten product listings.
+- [LinkedIn Premium](https://notifyu.me/linkedin-premium.html): Compare LinkedIn Premium Career at ₹1,499 and Business at ₹2,499 for 6 months. View InMail benefits, account eligibility and voucher activation steps.
+- [Coursera Plus](https://notifyu.me/coursera-plus.html): Get a Coursera Plus account for 1 year at ₹2,999. Explore course and certificate options, access checks, delivery details and Telegram ordering with UPI.
+- [Cult.fit Elite](https://notifyu.me/cultfit-elite.html): Buy a Cult.fit Elite 1-month voucher for ₹1,399. Check city and gym eligibility, active-pass rules, delivery time and redemption on your own mobile number.
+- [Framer Pro](https://notifyu.me/framer-pro.html): Get a Framer Pro 1-year site-plan coupon for ₹1,599. Compare CMS, custom domain and staging needs, then check site eligibility and redemption steps.
+- [DataCamp Premium](https://notifyu.me/datacamp-premium.html): Buy 3 months of DataCamp Premium access for ₹349. Get fresh account delivery details, Python and SQL learning options, certification FAQs and UPI ordering.
+- [QuillBot Premium](https://notifyu.me/quillbot-premium.html): Get a 1-month QuillBot Premium coupon for ₹249. Review paraphrasing, writing modes, summarizer limits and personal-account activation before ordering.
+- [FX Replay Pro](https://notifyu.me/fxreplay-pro.html): Get a 5-day FX Replay Pro backtesting pass for ₹149. Review replay features, access delivery, session planning and UPI ordering before buying.
+- [MongoDB Atlas credits](https://notifyu.me/mongodb-credits.html): Buy a $500 MongoDB Atlas credit voucher for ₹2,499. Check organization eligibility, expiry, billing coverage and promo-code redemption before ordering.
+- [Amazon Prime](https://notifyu.me/amazon-prime.html): Buy a 1-year Amazon Prime offer for ₹999 on your own account. Check activation eligibility, shopping benefits, Prime Video ads and delivery before paying.
+- [Canva Pro team access](https://notifyu.me/canva-pro.html): Check the Canva team invite link and seat availability. Learn how joining a team works, what to do if it is full, and how to ask about a private access pass.
 
-## Trading & Productivity Tools
-- [FxReplay Pro](https://notifyu.me/fxreplay-pro.html): 5-day professional forex backtesting pass with TradingView charting and multi-timeframe bar replay.
-
-## Fitness & Lifestyle
-- [Cult.fit Elite Pass](https://notifyu.me/cultfit-elite.html): Discounted Cult.fit Elite gym access voucher for centers and group classes across India.
-
-## Developer & Startup Infrastructure
-- [Framer Pro](https://notifyu.me/framer-pro.html): 1-Year Framer Pro plan code for building and publishing high-performance custom websites.
-- [MongoDB Atlas Startup Credits](https://notifyu.me/mongodb-credits.html): Discounted MongoDB Atlas cloud database credits for scalable backend deployments.
-
-## Career & Professional Growth
-- [LinkedIn Premium](https://notifyu.me/linkedin-premium.html): 6-Month Career Plan upgrade via official activation voucher link on personal account.
-
-## Learning & Academic Tools
-- [Coursera Plus](https://notifyu.me/coursera-plus.html): 1-Year unlimited access pass to 7,000+ courses, Specializations, and Professional Certificates.
-- [DataCamp Premium](https://notifyu.me/datacamp-premium.html): 3-Month full access pass to 500+ interactive courses in Python, SQL, R, and Data Science Career Tracks.
-- [QuillBot Premium](https://notifyu.me/quillbot-premium.html): 1-Month unlimited paraphrasing pass unlocking all 9 writing modes, 25k-word summarizer, and plagiarism scanner via coupon code.
-
-## Entertainment & Shopping
-- [Amazon Prime](https://notifyu.me/amazon-prime.html): 12-Month full-benefit Prime membership (4K Prime Video, 1-day delivery, ad-free music) activating directly on personal mobile number.
-
-## Support, Verification & Ordering
-- Telegram Orders: https://t.me/Mrpremium10
-- Accepted Payment Methods: UPI (Google Pay, PhonePe, Paytm, BHIM, QR code) and Crypto (USDT)
+## Ordering and support
+- [Telegram contact](https://t.me/Mrpremium10): Confirm price, availability, eligibility and delivery before payment.
